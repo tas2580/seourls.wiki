@@ -1,5 +1,3 @@
-# Webserver configuration
-
 The extension modifies the links that are outputed by the forum. So you need to rewrite the new links to working URLs.
 
 ## Apache
